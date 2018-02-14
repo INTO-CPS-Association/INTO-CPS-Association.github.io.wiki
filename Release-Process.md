@@ -1,0 +1,169 @@
+# Releases
+
+The INTO-CPS project provides releases which consists of a collection of compatible tools tagged with a common release number for the tool chain. These releases can be fetched using the INTO-CPS Application and the tools from each release can be downloaded, and/or installed individually.
+
+# Release Process
+
+**Note: When you edit the JSON files, take care not to break them. Please run through a checker such as https://jsonlint.com/ before committing.**
+
+## Tool releases
+When a tool in the tool chain needs to be released in a new version the tool provider does the following:
+
+- check the development branch to see if the latest release `x.x.x.json` is **NOT** present in [versions.json](https://github.com/into-cps-association/into-cps-association.github.io/blob/master/download/versions.json) on the master branch.
+ - if it is present a copy of it is added to the `development` branch with an updated version number
+ - updated the `versions.json` file in the `development` branch with the new version
+- the tool provider updates the tool entried in the `x.x.x-json` file according to the new release of their tool
+
+
+*Note to tool suppliers: The download URLs are public so in case of non-free you might want to take this fact into consideration.*
+
+## Activating the Release
+
+The release will be activated by a merge of `development` into `master`. This will be done by AU at scheduled dates.
+
+## Accessing and Testing a none Activated Release
+The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
+
+## Release JSON format
+
+The `versions.json` file format is shown below. It lists all releases. (Remember to match the key with the file name) 
+
+```
+{
+    "0.0.6": "0.0.6.json",
+    "0.0.5": "0.0.5.json"
+}
+```
+
+Each specific release `x.x.x.json` JSON contains all the relevant information about each tool, and has the following format:
+
+```
+{
+    "version": "<INTO_CPS_VERSION>",
+    "tools": {
+        "<SHORT_TOOL_NAME>": {
+            "name": "<FULL_TOOL_NAME>",
+            "version": "<TOOL_VERSION>",
+            "description": "<TOOL_DESCRIPTION>",
+            "platforms": {
+                "PLATFORM": {
+                    "url": "<TOOL_DOWNLOAD_URL>",
+                    "filename": "<FILE_NAME>",
+                    "md5sum": "<MD5_SUM>",
+                    "action": "<INSTALLATION_ACTION>"
+                },
+                ...
+            }
+        },
+        ...
+    }
+}
+```
+
+* INTO_CPS_VERSION: The INTO-CPS release version.
+* SHORT_TOOL_NAME: A short form of the tool name.
+* FULL_TOOL_NAME: The full name of the tool.
+* TOOL_VERSION: The tool version.
+* PLATFORM: One of: linux32, linux64, windows32, windows64, osx64
+* TOOL_DOWNLOAD_URL: The tool download URL
+* FILE_NAME: The file name of the file the TOOL_DOWNLOAD_URL points to. The file name is not necessarily part of the URL and badly configured sites might not include the name in the header.
+* MD5_SUM: The md5sum of the tool installation file.
+* INSTALLATION_ACTION: One of: unpack, launch. *unpack* means that file being downloaded is expected to be a zip-file and it well get unpacked into a selected installation directory. *launch* means that the file being downloaded is an executable that simple needs to be launched in order to start the installation.
+
+
+### Example
+```
+{
+  "version": "0.0.7",
+  "tools": {
+    "20sim": {
+      "name": "20-sim",
+      "version": "4.5.4b6171-2015-09-28",
+      "description": "Modeling and simulation tool",
+      "platforms": {
+        "windows32": {
+          "url": "https:\/\/dl.dropboxusercontent.com\/u\/7249985\/controllab\/20sim\/20-sim-4.6.1.6846-intocps-win32.exe",
+          "filename": "20-sim-4.6.1.6846-intocps-win32.exe",
+          "md5sum": "3dbfd82ebf80499ac9ca5d5ffb53a06b",
+          "action": "launch"
+        },
+        "windows64": {
+          "url": "https:\/\/dl.dropboxusercontent.com\/u\/7249985\/controllab\/20sim\/20-sim-4.6.1.6846-intocps-win32.exe",
+          "filename": "20-sim-4.6.1.6846-intocps-win32.exe",
+          "md5sum": "3dbfd82ebf80499ac9ca5d5ffb53a06b",
+          "action": "launch"
+        }
+      }
+    },
+    "coe": {
+      "name": "Co-simulation Orchestration Engine",
+      "description": "Co-simulation Orchestration Engine",
+      "version": "0.0.6",
+      "platforms": {
+        "linux32": {
+          "url": "http:\/\/overture.au.dk\/artifactory\/simple\/into-cps\/org\/intocps\/orchestration\/coe\/0.0.6\/coe-0.0.6-jar-with-dependencies.jar",
+          "filename": "coe.jar",
+          "md5sum": "69dfb95e35e5368dc25451df21670c12",
+          "action": "none"
+        },
+        "linux64": {
+          "url": "http:\/\/overture.au.dk\/artifactory\/simple\/into-cps\/org\/intocps\/orchestration\/coe\/0.0.6\/coe-0.0.6-jar-with-dependencies.jar",
+          "filename": "coe.jar",
+          "md5sum": "69dfb95e35e5368dc25451df21670c12",
+          "action": "none"
+        },
+        "windows32": {
+          "url": "http:\/\/overture.au.dk\/artifactory\/simple\/into-cps\/org\/intocps\/orchestration\/coe\/0.0.6\/coe-0.0.6-jar-with-dependencies.jar",
+          "filename": "coe.jar",
+          "md5sum": "69dfb95e35e5368dc25451df21670c12",
+          "action": "none"
+        },
+        "windows64": {
+          "url": "http:\/\/overture.au.dk\/artifactory\/simple\/into-cps\/org\/intocps\/orchestration\/coe\/0.0.6\/coe-0.0.6-jar-with-dependencies.jar",
+          "filename": "coe.jar",
+          "md5sum": "69dfb95e35e5368dc25451df21670c12",
+          "action": "none"
+        },
+        "osx64": {
+          "url": "http:\/\/overture.au.dk\/artifactory\/simple\/into-cps\/org\/intocps\/orchestration\/coe\/0.0.6\/coe-0.0.6-jar-with-dependencies.jar",
+          "filename": "coe.jar",
+          "md5sum": "69dfb95e35e5368dc25451df21670c12",
+          "action": "none"
+        }
+      }
+    }
+  }
+}
+```
+
+## Examples Releases
+
+The procedure for releasing examples is very similar to the one for tools. Releasing an example means making it available for import via the app. The `examples/examples.json` file defines which examples are available for import. To add/remove an example from the import list, simply edit the file accordingly.
+
+There are 2 relevant branches for `examples.json`:
+* the `master` branch controls which examples are imported by the app when running in normal mode
+* the `examples-dev` branch controls which examples are imported by the app when running in development mode
+
+The procedure to add/remove an example is:
+
+1. edit `examples.json` in the `examples-dev` branch and push it
+2. run the app in development mode (can be turned on in the settings window) and make sure everything is working as expected
+3. merge `examples-dev` into master
+
+It is **very** important that `examples-dev` is not used for anything other than editing `examples.json`. Otherwise, there is a risk breaking things when it is merged into master.
+
+### Sample 
+
+```json
+{
+  "examples": [
+    {
+      "name": "Case Study: Three Tank",
+      "git": "https:\/\/github.com\/into-cps\/case-study_three_tank.git"
+    }   {
+      "name": "Case Study: FCU",
+      "git": "https:\/\/github.com\/into-cps\/case-study_fcu.git"
+    }
+  ]
+}
+```
