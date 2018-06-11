@@ -69,7 +69,7 @@ Each specific release `x.x.x.json` JSON contains all the relevant information ab
 * TOOL_DOWNLOAD_URL: The tool download URL
 * FILE_NAME: The file name of the file the TOOL_DOWNLOAD_URL points to. The file name is not necessarily part of the URL and badly configured sites might not include the name in the header.
 * MD5_SUM: The md5sum of the tool installation file.
-* INSTALLATION_ACTION: One of: unpack, launch. *unpack* means that file being downloaded is expected to be a zip-file and it well get unpacked into a selected installation directory. *launch* means that the file being downloaded is an executable that simple needs to be launched in order to start the installation.
+* INSTALLATION_ACTION: One of: unpack, launch, or show. *unpack* means that file being downloaded is expected to be a zip-file and it well get unpacked into a selected installation directory. *launch* means that the file being downloaded is an executable that simple needs to be launched in order to start the installation. *show* means the file being downloaded with be shown in a file explorer after successful download.
 
 
 ### Example
