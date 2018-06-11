@@ -9,17 +9,13 @@ The INTO-CPS project provides releases which consists of a collection of compati
 ## Tool releases
 When a tool in the tool chain needs to be released in a new version the tool provider does the following:
 
-- check the development branch to see if the latest release `x.x.x.json` is **NOT** present in [versions.json](https://github.com/into-cps-association/into-cps-association.github.io/blob/master/download/versions.json) on the master branch.
- - if it is present a copy of it is added to the `development` branch with an updated version number
- - updated the `versions.json` file in the `development` branch with the new version
-- the tool provider updates the tool entried in the `x.x.x-json` file according to the new release of their tool
+- Add the tool to the json file with the highest version number located in downloader directory of the development branch 
 
-
-*Note to tool suppliers: The download URLs are public so in case of non-free you might want to take this fact into consideration.*
+*Note to tool suppliers: The download URLs are publicly available*
 
 ## Activating the Release
 
-The release will be activated by a merge of `development` into `master`. This will be done by AU at scheduled dates.
+The release will be activated by a merge of `development` into `master`. This will be caried out by **AU** at scheduled dates.
 
 ## Accessing and Testing a none Activated Release
 The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
