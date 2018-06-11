@@ -6,7 +6,7 @@ This document concerns:
 * Adding/updating/removing tools available via the INTO-CPS download manager of the INTO-CPS Application
 * Adding/removing examples available via the INTO-CPS examples downloader of the INTO-CPS Application
 
-**See [Testing Procedure](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedure) for tool testing procedures**
+**See [Testing Procedure](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedure) for testing procedures**
 
 # Release Process
 **Note: When you edit the JSON files, take care not to break them. Please run through a checker such as https://jsonlint.com/ before committing.**
