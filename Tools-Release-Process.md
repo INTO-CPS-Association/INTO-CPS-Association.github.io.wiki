@@ -2,8 +2,13 @@
 
 The INTO-CPS project provides releases which consists of a collection of compatible tools tagged with a common release number for the tool chain. These releases can be fetched using the INTO-CPS Application and the tools from each release can be downloaded, and/or installed individually.
 
-# Release Process
+This document concerns:
+* Adding/updating/removing tools available via the INTO-CPS download manager of the INTO-CPS Application
+* Adding/removing examples available via the INTO-CPS examples downloader of the INTO-CPS Application
 
+**See [Testing Procedure](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedure) for tool testing procedures**
+
+# Release Process
 **Note: When you edit the JSON files, take care not to break them. Please run through a checker such as https://jsonlint.com/ before committing.**
 
 ## Tool releases
