@@ -19,7 +19,7 @@ For individual tool releases see the relevant procedure for the given tool(s).
 
 # Procedure 1: Essential Functionality 
 1. Use Download Manager to download Maestro
-2. Import Git Project XX
+2. Import [Git Project](https://github.com/INTO-CPS-Association/Release-Testing)
 3. Create MM
 4. Create Co-Simulation Configuration
 5. Execute Co-Simulation
