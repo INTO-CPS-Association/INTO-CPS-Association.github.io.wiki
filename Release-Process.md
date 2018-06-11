@@ -20,7 +20,7 @@ When a tool in the tool chain needs to be released in a new version the tool pro
 
 ## Activating the Release
 
-The release will be activated by a merge of `development` into `master`. This will be caried out by **AU** at scheduled dates.
+The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See  [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
 
 ## Accessing and Testing a none Activated Release
 The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
