@@ -16,7 +16,7 @@ For details on **integrating functionality into the INTO-CPS Application** see [
 ## Tool releases
 When a tool in the tool chain needs to be released in a new version the tool provider does the following:
 
-- Add the tool to the json file with the highest version number located in downloader directory of the development branch 
+- Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download)
 
 *Note to tool suppliers: The download URLs are publicly available*
 
