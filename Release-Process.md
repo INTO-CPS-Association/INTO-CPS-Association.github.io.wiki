@@ -1,4 +1,4 @@
-The INTO-CPS project provides releases which consists of a collection of compatible tools tagged with a common release number for the tool chain. These releases can be fetched using the INTO-CPS Application and the tools from each release can be downloaded, and/or installed individually.
+The INTO-CPS project provides releases, which consists of a collection of compatible tools tagged with a common release number for the tool chain. These releases can be fetched using the INTO-CPS Application and the tools from each release can be downloaded, and/or installed individually.
 
 This document concerns:
 * Adding/updating/removing tools available via the INTO-CPS download manager of the INTO-CPS Application
