@@ -4,7 +4,7 @@ This document concerns:
 * Adding/updating/removing tools available via the INTO-CPS download manager of the INTO-CPS Application
 * Adding/removing examples available via the INTO-CPS examples downloader of the INTO-CPS Application
 
-For details on **testing procedures**, see [Testing Procedure](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedure)
+For details on **testing procedures**, see [Testing Procedures](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedures)
 
 For details on **integrating functionality into the INTO-CPS Application** see [INTO-CPS Application Wiki](https://github.com/INTO-CPS-Association/into-cps-application/wiki)
 
@@ -12,7 +12,7 @@ For details on **integrating functionality into the INTO-CPS Application** see [
 
 # Tool Releases
 When a tool in the tool chain needs to be released in a new version the **tool provider** does the following:  
-Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download)
+Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download). It is possible to test tools added to the development branch, that are not yet merged to the release branch. See  **Accessing and Testing a Development Tool** further down.
 
 *Note to tool providers: The download URLs are publicly available*
 
@@ -129,7 +129,7 @@ Each specific release `x.x.x.json` JSON contains all the relevant information ab
 }
 ```
 
-# Accessing and Testing a none Activated Release
+# Accessing and Testing a Development Tool 
 The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
 
 # Activating the Release (AU)
