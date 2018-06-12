@@ -13,22 +13,15 @@ For details on **integrating functionality into the INTO-CPS Application** see [
 # Release Process
 **Note: When you edit the JSON files, take care not to break them. Please run through a checker such as https://jsonlint.com/ before committing.**
 
-## Tool releases
-When a tool in the tool chain needs to be released in a new version the tool provider does the following:
-
-- Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download)
+## Tool Releases (TOOL PROVIDER RESPONSIBLE)
+When a tool in the tool chain needs to be released in a new version the tool provider does the following:  
+Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download)
 
 *Note to tool suppliers: The download URLs are publicly available*
 
-## Activating the Release
+### JSON format
 
-The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See  [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
-
-## Accessing and Testing a none Activated Release
-The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
-
-## Release JSON format
-
+#### versions.json (AU RESPONSIBLE)
 The `versions.json` file format is shown below. It lists all releases. (Remember to match the key with the file name) 
 
 ```
@@ -37,7 +30,7 @@ The `versions.json` file format is shown below. It lists all releases. (Remember
     "0.0.5": "0.0.5.json"
 }
 ```
-
+#### x.x.x.json (TOOL PROVIDER RESPONSIBLE)
 Each specific release `x.x.x.json` JSON contains all the relevant information about each tool, and has the following format:
 
 ```
@@ -138,6 +131,13 @@ Each specific release `x.x.x.json` JSON contains all the relevant information ab
   }
 }
 ```
+
+## Accessing and Testing a none Activated Release
+The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
+
+## Activating the Release (AU)
+
+The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See  [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
 
 ## Examples Releases
 
