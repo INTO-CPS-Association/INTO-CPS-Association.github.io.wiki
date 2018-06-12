@@ -4,6 +4,9 @@ This page describes the testing procedures related to tool releases of INTO-CPS.
 Procedure 1 will be performed on every release of Maestro or the INTO-CPS Application.
 For individual tool releases see the relevant procedure for the given tool(s).
 
+A Release Candidate will be created 1 week before the official release.
+If a tool has been updated, then it is the responsibility of the tool provider to run the relevant procedure using the Release Candidate.
+
 
 # Acronyms
 **MM:** Multi-Model
