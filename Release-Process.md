@@ -4,15 +4,18 @@ This document concerns:
 * Adding/updating/removing tools available via the INTO-CPS download manager of the INTO-CPS Application
 * Adding/removing examples available via the INTO-CPS examples downloader of the INTO-CPS Application
 
-For details on **testing procedures**, see [Testing Procedures](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedures)
+For **Release Dates**, see [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
 
-For details on **integrating functionality into the INTO-CPS Application** see [INTO-CPS Application Wiki](https://github.com/INTO-CPS-Association/into-cps-application/wiki)
+For details on **Testing Procedures**, see [Testing Procedures](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Testing-Procedures)
+
+For details on **Integrating Functionality Into the INTO-CPS Application** see [INTO-CPS Application Wiki](https://github.com/INTO-CPS-Association/into-cps-application/wiki)
 
 **Note: When you edit the JSON files, take care not to break them. Please run through a checker such as https://jsonlint.com/ before committing.**
 
 # Tool Releases
 When a tool in the tool chain needs to be released in a new version the **tool provider** does the following:  
-Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download). It is possible to test tools added to the development branch, that are not yet merged to the release branch. See  **Accessing and Testing a Development Tool** further down.
+Add the tool to the JSON file with the **highest version number** located in **download directory** of the **development branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
+The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
 
 *Note to tool providers: The download URLs are publicly available*
 
@@ -129,12 +132,11 @@ Each specific release `x.x.x.json` JSON contains all the relevant information ab
 }
 ```
 
-# Accessing and Testing a Development Tool 
-The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so a release can be tested.
 
 # Activating the Release (AU)
+This step makes the tools added to the x.x.x.JSON in the `development` branch available in the `release` branch. This means, that they are accessible within the INTO-CPS Application, when it is not in development mode.  
 
-The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See  [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
+The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones)
 
 # Examples Releases
 
