@@ -4,11 +4,14 @@ This page describes the testing procedures related to tool releases of INTO-CPS.
 Procedure 1 will be performed on every release of Maestro or the INTO-CPS Application.
 For individual tool releases see the relevant procedure for the given tool(s).
 
-A Release Candidate will be created 1 week before the official release.
-If a tool has been updated, then it is the responsibility of the tool provider to run the relevant procedure using the Release Candidate.
+A Release Candidate (RC) of the INTO-CPS Application will be created 1 week before the official release, if there are any changes to the INTO-CPS Application.
+If a tool has been updated, then it is the responsibility of the tool provider to run the relevant procedure using the RC. If no new RC has been produced, then use the newest version of the INTO-CPS Application.
 
+**Remember** to tick of `development` in the INTO-CPS Application Settings, so you download the tools listed in the development branch.
 
 # Acronyms
+
+**RC:** Release Candidate
 **MM:** Multi-Model
 
 **DSE:** Design Space Exploration
