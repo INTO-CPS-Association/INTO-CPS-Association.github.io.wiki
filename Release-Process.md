@@ -15,7 +15,7 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 # Tool Releases
 When a tool in the tool chain needs to be released in a new version the **tool provider** does the following:  
 Add the tool to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
-The INTO-CPS Application has a setting that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
+The INTO-CPS Application has a setting (configurable on the UI) that allows it to operate in development mode. This will switch the download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
 
 *Note to tool providers: The download URLs are publicly available*
 
