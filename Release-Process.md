@@ -138,7 +138,7 @@ This step makes the tools added to the x.x.x.JSON in the `development` branch av
 
 The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones). 
 The process is:
-* Check that `python2 testLatest.py --path versions.json` runs smoothly
+* Check that `python2 testLatest.py --path versions.json` runs smoothly on the development branch
 * Checkout master `git checkout master`
 * Merge development into master: `git merge development`
 * Push master `git push`
