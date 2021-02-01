@@ -21,13 +21,14 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 1. Add the new link to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
 2. Update the md5sum for the new file
 3. Test in the INTO-CPS Application using by selecting the development mode. 
+4. Remove in case of failure. 
 
 ### To add a tool to release do the following:
   
 1. Add the tool to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
   Please check the format at [Tools-JSON-Format](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Tools-JSON-Format).
 2. Test in the INTO-CPS Application using by selecting the development mode. 
- 
+3. Remove in case of failure.
 >    The INTO-CPS Application has a setting (configurable on the UI) that allows it to operate in development mode. This will switch the  download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
 > *Note to tool providers: The download URLs are publicly available*
 
@@ -37,17 +38,16 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 ## 2. Activating the Release (AU)
 This step makes the tools added to the x.x.x.JSON in the `development` branch available in the `release` branch. This means, that they are accessible within the INTO-CPS Application, when it is not in development mode.  
 
-The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones). 
 The process is:
-* Check that `python2 testLatest.py --path versions.json` runs smoothly on the development branch
-* Checkout master `git checkout master`
-* Merge development into master: `git merge development`
-* Push master `git push`
-* Create a git tag corresponding to the bundle version: `git tag tool-bundle-x.x.xx`
-* Push the tag: `git push origin tool-bundle-x.x.xx`
-* Checkout development `git checkout development`
-* Create a new version by `cp 0.0.xx.json 0.0.xx+1.json` and update the version within the file.
-* Add it to `versions.json`. The `versions.json` file format is shown below. It lists all releases. (Remember to match the key with the file name) 
+1. Check that `python2 testLatest.py --path versions.json` runs smoothly on the development branch
+2. Checkout master `git checkout master`
+3. Merge development into master: `git merge development`
+4. Push master `git push`
+5. Create a git tag corresponding to the bundle version: `git tag tool-bundle-x.x.xx`
+6. Push the tag: `git push origin tool-bundle-x.x.xx`
+7. Checkout development `git checkout development`
+8. Create a new version by `cp 0.0.xx.json 0.0.xx+1.json` and update the version within the file.
+9. Add it to `versions.json`. The `versions.json` file format is shown below. It lists all releases. (Remember to match the key with the file name) 
   ```
   {
     "0.0.6": "0.0.6.json",
