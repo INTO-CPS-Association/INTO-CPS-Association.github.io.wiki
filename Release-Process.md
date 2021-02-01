@@ -14,9 +14,15 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 
 # Release Process
 
-## Tool Releases
+## 1. Tool Releases
 
-To add a tool to release do the following:
+### To upgrade a tool in release do the following:
+  
+1. Add the new link to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
+2. Update the md5sum for the new file
+3. Test in the INTO-CPS Application using by selecting the development mode. 
+
+### To add a tool to release do the following:
   
 1. Add the tool to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
   Please check the format at [Tools-JSON-Format](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Tools-JSON-Format).
@@ -24,11 +30,11 @@ To add a tool to release do the following:
  
 >    The INTO-CPS Application has a setting (configurable on the UI) that allows it to operate in development mode. This will switch the  download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
 > *Note to tool providers: The download URLs are publicly available*
-3. Activate the release or open an issue requesting to do so [Activate Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process/#activating-the-release-au).
 
 
 
-## Activating the Release (AU)
+
+## 2. Activating the Release (AU)
 This step makes the tools added to the x.x.x.JSON in the `development` branch available in the `release` branch. This means, that they are accessible within the INTO-CPS Application, when it is not in development mode.  
 
 The release will be activated by a merge of `development` into `master`. This will be carried out by **AU** at scheduled dates. See [Milestones](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/milestones). 
@@ -49,7 +55,7 @@ The process is:
   }
   ```
 
-### Examples Releases
+### 3. Release examples
 
 The procedure for releasing examples is very similar to the one for tools. Releasing an example means making it available for import via the app. The `examples/examples.json` file defines which examples are available for import. To add/remove an example from the import list, simply edit the file accordingly.
 
