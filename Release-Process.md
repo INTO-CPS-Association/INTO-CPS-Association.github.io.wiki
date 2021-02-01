@@ -19,7 +19,7 @@ To add a tool to release do the following:
  
 >    The INTO-CPS Application has a setting (configurable on the UI) that allows it to operate in development mode. This will switch the  download manager to use the `development` branch for fetching releases so tools can be tested before an official release.
 > *Note to tool providers: The download URLs are publicly available*
-3. Activate the release or open an issue requesting to do so [Activate Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process/_edit#activating-the-release-au).
+3. Activate the release or open an issue requesting to do so [Activate Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process/#activating-the-release-au).
 
 ## JSON format
 
