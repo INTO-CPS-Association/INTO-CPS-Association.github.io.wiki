@@ -43,8 +43,8 @@ The process is:
 2. Checkout master `git checkout master`
 3. Merge development into master: `git merge development`
 4. Push master `git push`
-5. Create a git tag corresponding to the bundle version: `git tag tool-bundle-x.x.xx`
-6. Push the tag: `git push origin tool-bundle-x.x.xx`
+5. Create a git tag corresponding to the bundle version: `git tag vx.x.x`
+6. Push the tag: `git push origin vx.x.x`
 7. Checkout development `git checkout development`
 8. Create a new version by `cp 0.0.xx.json 0.0.xx+1.json` and update the version within the file.
 9. Add it to `versions.json`. The `versions.json` file format is shown below. It lists all releases. (Remember to match the key with the file name) 
