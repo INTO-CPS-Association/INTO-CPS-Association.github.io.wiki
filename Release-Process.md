@@ -57,6 +57,7 @@ The process is:
   ```
 10. Commit and push new file and changes
 11. Create a new milestone 
+12. Test if the Donwload Manager in the app is updated with the development setting checkbox on and off!
 
 ### 3. Release examples
 
