@@ -17,7 +17,7 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 ## 1. Tool Releases
 
 ### To upgrade a tool in release do the following:
-  
+0. cd to download  
 1. Add the new link to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
 2. Update the md5sum for the new file
 3. Test in the INTO-CPS Application using by selecting the development mode. 
