@@ -24,7 +24,7 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 4. Remove in case of failure. 
 
 ### To add a tool to release do the following:
-0. cd to donwload  
+0. cd to download  
 1. Add the tool to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
   Please check the format at [Tools-JSON-Format](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Tools-JSON-Format).
 2. Test in the INTO-CPS Application using by selecting the development mode. 
@@ -39,6 +39,7 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 This step makes the tools added to the x.x.x.JSON in the `development` branch available in the `release` branch. This means, that they are accessible within the INTO-CPS Application, when it is not in development mode.  
 
 The process is:
+0. cd to download
 1. Check that `python2 testLatest.py --path versions.json` runs smoothly on the development branch
 2. Checkout master `git checkout master`
 3. Merge development into master: `git merge development`
