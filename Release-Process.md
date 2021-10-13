@@ -24,7 +24,7 @@ For details on **Integrating Functionality Into the INTO-CPS Application** see [
 4. Remove in case of failure. 
 
 ### To add a tool to release do the following:
-  
+0. cd to donwload  
 1. Add the tool to the JSON file with the **highest version number** located in **download directory** of the **`development` branch**.  [Link](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/tree/development/download).  
   Please check the format at [Tools-JSON-Format](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Tools-JSON-Format).
 2. Test in the INTO-CPS Application using by selecting the development mode. 
