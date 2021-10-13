@@ -55,7 +55,8 @@ The process is:
     "0.0.5": "0.0.5.json"
   }
   ```
-10. Create a new milestone 
+10. Commit and push new file and changes
+11. Create a new milestone 
 
 ### 3. Release examples
 
